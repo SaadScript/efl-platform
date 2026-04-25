@@ -1,0 +1,130 @@
+/* components/InvestmentCalculator.module.css */
+.sectionLabel {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.planGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.planCard {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+
+.planCard:hover { border-color: var(--accent); }
+
+.planSelected {
+  border: 1.5px solid var(--accent);
+  background: var(--accent-light);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: var(--radius-md);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.badgeBlue { background: var(--accent-light); color: var(--accent); }
+.badgeGreen { background: var(--green-light); color: var(--green); }
+.badgeAmber { background: var(--amber-light); color: var(--amber); }
+
+.planName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.planDetail {
+  font-size: 11px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.results { margin-top: 1.5rem; }
+
+.tableCard { padding: 0; overflow: hidden; margin-bottom: 1rem; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th {
+  text-align: left;
+  padding: 8px 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 0.5px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.table td {
+  padding: 8px 10px;
+  border-bottom: 0.5px solid var(--border);
+  color: var(--text);
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+.bold { font-weight: 500; }
+.blue { color: var(--accent); }
+.green { color: var(--green); }
+.amber { color: var(--amber); }
+
+.recBanner {
+  background: var(--accent-light);
+  border: 0.5px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.chartWrap { margin-bottom: 1rem; }
+
+.saveRow { display: flex; justify-content: flex-end; }
+
+@media (max-width: 540px) {
+  .planGrid { grid-template-columns: 1fr; }
+  .row { grid-template-columns: 1fr; }
+  .table { font-size: 11px; }
+  .table th, .table td { padding: 6px 6px; }
+}

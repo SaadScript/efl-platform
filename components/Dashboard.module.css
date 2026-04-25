@@ -1,0 +1,114 @@
+/* components/Dashboard.module.css */
+.loading {
+  color: var(--text-secondary);
+  font-size: 14px;
+  padding: 1rem 0;
+}
+
+.toggleRow {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 1.25rem;
+}
+
+.toggle {
+  padding: 7px 16px;
+  font-size: 13px;
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-secondary);
+  transition: all .15s;
+}
+
+.toggle:hover { background: var(--bg-secondary); color: var(--text); }
+
+.toggleActive {
+  background: var(--accent-light);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.empty {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.quoteList { display: flex; flex-direction: column; gap: 12px; }
+
+.quoteCard { padding: 1rem 1.25rem; }
+
+.quoteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.quotePlan { font-size: 15px; font-weight: 500; color: var(--text); }
+.quoteMeta { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+.deleteBtn {
+  font-size: 12px;
+  color: var(--danger);
+  background: transparent;
+  border: 0.5px solid var(--danger);
+  border-radius: var(--radius-md);
+  padding: 4px 10px;
+  transition: background .15s;
+}
+.deleteBtn:hover { background: var(--danger-light); }
+
+.quoteMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.qMetric {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: .6rem .75rem;
+}
+
+.qLabel { font-size: 11px; color: var(--text-secondary); margin-bottom: 3px; }
+.qValue { font-size: 15px; font-weight: 500; color: var(--text); }
+.blue { color: var(--accent); }
+.green { color: var(--green); }
+.amber { color: var(--amber); }
+
+.tableCard { padding: 0; overflow-x: auto; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 560px;
+}
+
+.table th {
+  text-align: left;
+  padding: 8px 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 0.5px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.table td {
+  padding: 8px 10px;
+  border-bottom: 0.5px solid var(--border);
+  color: var(--text);
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+@media (max-width: 480px) {
+  .quoteMetrics { grid-template-columns: 1fr 1fr; }
+}
